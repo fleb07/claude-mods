@@ -1,0 +1,6 @@
+{
+  "name": "pulisci",
+  "version": "0.1.0",
+  "description": "/pulisci: trasforma un prompt dettato a voce in un prompt chiaro con un modello piccolo, mostra l'anteprima e lo invia solo se confermi.",
+  "license": "MIT"
+}

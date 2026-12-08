@@ -1,0 +1,6 @@
+{
+  "name": "night-shift",
+  "version": "0.1.0",
+  "description": "Fa lavorare Claude in autonomia (anche di notte) fermandosi al tetto di quota impostato da te.",
+  "license": "MIT"
+}

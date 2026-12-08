@@ -5,19 +5,24 @@
   },
   "plugins": [
     {
-      "name": "nightshift",
-      "source": "./nightshift",
-      "description": "Lavoro notturno una tantum, solo su richiesta (/nightshift)"
-    },
-    {
       "name": "auto-effort",
       "source": "./auto-effort",
-      "description": "Effort automatico in base al prompt"
+      "description": "Sceglie in automatico l'effort giusto per ogni prompt"
     },
     {
-      "name": "prompt-reorganizer",
-      "source": "./prompt-reorganizer",
-      "description": "Riorganizza il prompt in obiettivo/contesto/vincoli"
+      "name": "night-shift",
+      "source": "./night-shift",
+      "description": "Lavoro autonomo notturno con tetto di quota, solo su richiesta (/notte)"
+    },
+    {
+      "name": "punto",
+      "source": "./punto",
+      "description": "/punto: a che punto è la chat, anche per chat vecchie"
+    },
+    {
+      "name": "pulisci",
+      "source": "./pulisci",
+      "description": "/pulisci: da prompt dettato a prompt pulito, con anteprima"
     }
   ]
 }

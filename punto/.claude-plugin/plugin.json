@@ -1,0 +1,6 @@
+{
+  "name": "punto",
+  "version": "0.1.0",
+  "description": "/punto: riassume a che punto è la chat (obiettivo, fatto, prossimi passi) leggendo la trascrizione, anche di chat vecchie.",
+  "license": "MIT"
+}
