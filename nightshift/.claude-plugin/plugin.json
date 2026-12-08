@@ -1,0 +1,6 @@
+{
+  "name": "nightshift",
+  "version": "0.1.0",
+  "description": "Esegue un lavoro di notte, solo quando lo chiedi con /nightshift <compito> [alle HH:MM]",
+  "license": "MIT"
+}

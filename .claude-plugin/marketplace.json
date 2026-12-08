@@ -1,0 +1,13 @@
+{
+  "name": "claude-mods",
+  "owner": {
+    "name": "fleb07"
+  },
+  "plugins": [
+    {
+      "name": "nightshift",
+      "source": "./nightshift",
+      "description": "Lavoro notturno una tantum, solo su richiesta (/nightshift)"
+    }
+  ]
+}
