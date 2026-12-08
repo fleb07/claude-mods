@@ -8,6 +8,16 @@
       "name": "nightshift",
       "source": "./nightshift",
       "description": "Lavoro notturno una tantum, solo su richiesta (/nightshift)"
+    },
+    {
+      "name": "auto-effort",
+      "source": "./auto-effort",
+      "description": "Effort automatico in base al prompt"
+    },
+    {
+      "name": "prompt-reorganizer",
+      "source": "./prompt-reorganizer",
+      "description": "Riorganizza il prompt in obiettivo/contesto/vincoli"
     }
   ]
 }
