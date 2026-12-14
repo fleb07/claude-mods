@@ -23,6 +23,11 @@
       "name": "pulisci",
       "source": "./pulisci",
       "description": "/pulisci: da prompt dettato a prompt pulito, con anteprima"
+    },
+    {
+      "name": "brain-dump",
+      "source": "./brain-dump",
+      "description": "Riordina un prompt lungo e disordinato in un brief in quattro parti (mod di Martes AI, v0.3.0)"
     }
   ]
 }

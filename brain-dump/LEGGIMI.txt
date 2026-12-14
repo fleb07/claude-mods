@@ -1,0 +1,22 @@
+LA MOD BRAIN-DUMP
+=================
+
+Quando mandi a Claude Code un prompt lungo e disordinato (oltre 120 parole),
+anche dettato a voce, la mod ti chiede se vuoi riordinarlo.
+Se dici si', fa al massimo tre domande sui punti che mancano
+e lo riscrive in quattro parti:
+- IL LAVORO        cosa deve fare, tutto intero
+- IL PERCHE'       per chi e' e a cosa serve
+- I PALETTI        solo quelli che contano
+- QUANDO E' FINITO come capiamo che il lavoro e' fatto bene
+Poi te lo rimette nella casella del prompt: lo controlli e premi invio.
+
+COME SI INSTALLA
+Trascina questo zip nella chat di Claude Code e scrivi:
+"Installa la mod in questo zip"
+Poi apri una sessione nuova.
+
+COSA TI SERVE
+Claude Code 2.1.287 o piu' recente nel terminale (2.1.286 nell'app desktop).
+
+Idea originale della mod: Ben AI. Versione italiana: Martes AI.

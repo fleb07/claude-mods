@@ -1,0 +1,10 @@
+{
+  "name": "brain-dump",
+  "version": "0.3.0",
+  "description": "Propone di riordinare un prompt lungo e sciolto in un brief in quattro parti (il lavoro, il perché, i paletti, quando è finito). Prima fa fino a tre domande sui punti che mancano davvero",
+  "author": {
+    "name": "Martes AI",
+    "url": "https://www.martes-ai.com"
+  },
+  "types": "./types/index.d.ts"
+}
